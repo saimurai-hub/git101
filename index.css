@@ -1,0 +1,74 @@
+.title {
+    display: flex;
+    justify-content: center;
+    padding-top: 10px;
+    height: 120px;
+    width: auto;
+    padding-bottom: 20px;
+
+} 
+
+body {
+    padding: 10px;
+    font-family: "Century Gothic";
+    min-width: 400px;
+    background-color: #87CEFA;
+    margin: 5px;
+    
+}
+
+input {
+    width: 92%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 3px solid #7DA1B4;
+    margin-bottom: 4px;
+}
+
+.input-section {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+button {
+    background: #FFF9B0;
+    color: #7DA1B4;
+    padding: 10px 20px;
+    border: 1px solid black;
+    font-weight: bold;
+   
+}
+
+.button-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 10px;
+    
+}
+
+#delete-btn {
+    background: #7DA1B4;
+    color:  #FFF9B0;
+}
+
+
+ul {
+    list-style: none;
+    padding-left: 15px;
+    padding-right: 15px;
+    border: 1 px solid #ffe800;
+
+}
+
+li {
+
+}
+
+a {
+    color: #FFF9B0;
+}
+
+
